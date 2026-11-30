@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Uganda National IT Skills Assessment 2026</title>
+    <link rel="stylesheet" href="survey.css">
+</head>
+<body>
+
+    <header>
+        <img src="pictures/download.jpg" style="max-width:80px;" alt="Uganda Coat of Arms">
+        <h1>National Information Technology Authority — Uganda</h1>
+    </header>
+
+    <section class="banner">
+        <h2>Uganda National IT Skills Assessment 2026</h2>
+    </section>
+
+    <section class="progress">
+        <div class="step active">Step 1 — Respondent Details</div>
+        <div class="step">Step 2 — Skills Assessment</div>
+        <div class="step">Step 3 — Submit</div>
+    </section>
+
+</body>
+<section class="survey-form">
+
+    <h2>Respondent Details</h2>
+
+    <form>
+
+        <fieldset>
+            <legend>Respondent Details</legend>
+
+            <div class="form-group">
+                <label for="title">Title</label>
+                <select id="title" name="title">
+                    <option value="">Select Title</option>
+                    <option>Mr</option>
+                    <option>Mrs</option>
+                    <option>Ms</option>
+                    <option>Dr</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname"
+                       minlength="4" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone"
+                       pattern="\+256[0-9]{9}">
+            </div>
+
+            <div class="form-group">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob">
+            </div>
+
+            <div class="form-group">
+                <label>Gender</label>
+
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Prefer not to say">
+                Prefer not to say
+            </div>
+
+            <div class="form-group">
+                <label for="region">Region</label>
+                <select id="region" name="region">
+                    <option value="">Select Region</option>
+                    <option>Central</option>
+                    <option>Eastern</option>
+                    <option>Northern</option>
+                    <option>Western</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Respondent Category</label>
+
+                <input type="radio" name="category" value="ICT Professional">
+                ICT Professional
+
+                <input type="radio" name="category" value="Government Officer">
+                Government Officer
+
+                <input type="radio" name="category" value="Student">
+                Student
+            </div>
+
+        </fieldset>
+
+    </form>
+
+</section>
+</html>
